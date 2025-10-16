@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latifah Zahra - Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="form-page">
+
+
+<header>
+  <div class="logo-header">
+    <img src="logo unm.png" alt="Logo UNM">
+    <div class="logo-text">
+      <span class="univ">UNIVERSITAS NEGERI MAKASSAR</span>
+      <span class="prodi">INFORMATIKA DAN KOMPUTER</span>
+    </div>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="form.html" class="active">Form</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="form-container">
+  <h1>Sign Up</h1>
+  <form action="#" method="post">
+
+    <label>Nama Lengkap:</label>
+    <input type="text" name="nama" placeholder="Masukkan nama lengkap" required>
+
+    <label>Alamat:</label>
+    <input type="text" name="alamat" placeholder="Masukkan alamat" required>
+
+    <label>Agama:</label>
+    <select name="agama" required>
+      <option value="">-- Pilih Agama --</option>
+      <option value="Islam">Islam</option>
+      <option value="Kristen">Kristen</option>
+      <option value="Katolik">Katolik</option>
+      <option value="Hindu">Hindu</option>
+      <option value="Buddha">Buddha</option>
+      <option value="Konghucu">Konghucu</option>
+    </select>
+
+    <label>No Telepon:</label>
+    <input type="tel" name="telepon" placeholder="Hanya angka, Minimal 10 digit" pattern="[0-9]{10,15}" required>
+
+    <label>Sosial Media:</label>
+    <input type="text" name="sosial" placeholder="Instagram/TikTok/Email (opsional)">
+
+    <label>Tempat & Tanggal Lahir:</label>
+    <input type="text" name="tempat_lahir" placeholder="Tempat Lahir" required>
+    <input type="date" name="tanggal_lahir" required>
+
+    <label>Gender:</label>
+    <select name="gender" required>
+      <option value="">-- Pilih Gender --</option>
+      <option value="Laki-laki">Laki-laki</option>
+      <option value="Perempuan">Perempuan</option>
+    </select>
+
+    <label>Status:</label>
+    <select name="status" required>
+      <option value="">-- Pilih Status --</option>
+      <option value="Mahasiswa">Mahasiswa</option>
+      <option value="Pelajar">Pelajar</option>
+      <option value="Bekerja">Bekerja</option>
+      <option value="Lainnya">Lainnya</option>
+    </select>
+
+    <label>Email:</label>
+    <input type="text" name="email" placeholder="Masukkan Email Anda">
+
+    <label>Password:</label>
+    <input type="password" name="password" placeholder="Masukkan password" required>
+
+    <label>Hobi:</label>
+    <select id="hobi" name="hobi" onchange="toggleHobiLainnya()" required>
+      <option value="">-- Pilih Hobi --</option>
+      <option value="Membaca">Membaca</option>
+      <option value="Menulis">Menulis</option>
+      <option value="Olahraga">Olahraga</option>
+      <option value="Musik">Musik</option>
+      <option value="Memasak">Memasak</option>
+      <option value="Lainnya">Lainnya</option>
+    </select>
+    <input type="text" id="hobi-lainnya" name="hobi_lainnya" placeholder="Tulis hobi lainnya..." style="display:none; margin-top:8px;">
+
+    <button type="submit" class="submit-btn">Submit</button>
+  </form>
+</main>
+
+<div class="bottom-center-nav">
+  <button type="button" class="back-btn" onclick="goBack()">Back</button>
+  <button type="button" class="next-btn" onclick="goToNext()">Next</button>
+</div>
+
+<footer>
+  © 2025 - Created by Latifah Zahra
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
